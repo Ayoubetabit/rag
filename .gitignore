@@ -1,0 +1,5 @@
+datasets_public
+__pycache__
+*.txt
+.env
+.venv
